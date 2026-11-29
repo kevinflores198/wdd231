@@ -26,7 +26,7 @@ h2 {
     outline-offset: 2px;
 }
 
-
+/* Header and navigation */
 header {
     position: relative;
     background-color: var(--navy);
@@ -114,7 +114,7 @@ footer :focus-visible {
     color: var(--navy);
 }
 
-
+/* Main content */
 main {
     display: block;
     max-width: 70rem;
@@ -158,7 +158,7 @@ main {
     margin-bottom: 0.75rem;
 }
 
-
+/* Member cards */
 .members {
     display: grid;
     gap: 1rem;
@@ -169,7 +169,8 @@ main {
 }
 
 .member-card,
-.panel {
+.panel,
+.level-card {
     display: grid;
     align-content: start;
     gap: 0.5rem;
@@ -228,7 +229,7 @@ main {
     display: none;
 }
 
-
+/* Home page */
 main.home {
     max-width: none;
     padding: 0;
@@ -343,7 +344,183 @@ main.home {
     gap: 1rem;
 }
 
+/* Join page and thank you page */
+.join-layout {
+    display: grid;
+    gap: 1.5rem;
+}
 
+.form-note {
+    margin: 0 0 1rem;
+}
+
+.required {
+    color: #b00020;
+    font-weight: 700;
+}
+
+.join-form label {
+    display: block;
+    margin-bottom: 1rem;
+    font-weight: 700;
+}
+
+.join-form input,
+.join-form select,
+.join-form textarea {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    margin-top: 0.35rem;
+    padding: 0.7rem 0.9rem;
+    border: 2px solid var(--navy);
+    border-radius: var(--radius);
+    background-color: var(--white);
+    color: var(--navy);
+    font: inherit;
+    font-weight: 400;
+}
+
+.join-form textarea {
+    resize: vertical;
+}
+
+.join-form input[type="submit"] {
+    width: auto;
+    min-height: 2.75rem;
+    margin-top: 0.5rem;
+    padding: 0 1.75rem;
+    border-radius: 999px;
+    background-color: var(--navy);
+    color: var(--white);
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.join-form input[type="submit"]:hover {
+    background-color: var(--gold);
+    color: var(--navy);
+}
+
+.level-list {
+    display: grid;
+    gap: 1rem;
+}
+
+.levels h2 {
+    margin: 0 0 1rem;
+    font-size: 1.5rem;
+}
+
+.level-card {
+    animation: level-in 0.8s ease-out both;
+}
+
+.level-card:nth-child(2) {
+    animation-delay: 0.15s;
+}
+
+.level-card:nth-child(3) {
+    animation-delay: 0.3s;
+}
+
+.level-card:nth-child(4) {
+    animation-delay: 0.45s;
+}
+
+@keyframes level-in {
+    from {
+        opacity: 0;
+        transform: translateY(1.5rem);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .level-card {
+        animation: none;
+    }
+}
+
+.level-card h3,
+.level-card p {
+    margin: 0;
+}
+
+.level-card h3 {
+    font-size: 1.25rem;
+}
+
+.level-button {
+    justify-self: start;
+    min-height: 2.75rem;
+    padding: 0 1.25rem;
+    border: 2px solid var(--navy);
+    border-radius: 999px;
+    background-color: var(--white);
+    color: var(--navy);
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.level-button:hover {
+    background-color: var(--navy);
+    color: var(--white);
+}
+
+dialog {
+    width: min(90vw, 28rem);
+    max-height: 90vh;
+    padding: 1.5rem;
+    border: 0;
+    border-radius: var(--radius);
+    background-color: var(--white);
+    color: var(--navy);
+    overflow: auto;
+}
+
+dialog::backdrop {
+    background-color: #0b2545b3;
+}
+
+dialog h2 {
+    margin: 0 0 0.25rem;
+    font-size: 1.5rem;
+}
+
+dialog ul {
+    margin: 0.75rem 0 1.25rem;
+    padding-left: 1.25rem;
+}
+
+.dialog-price {
+    margin: 0;
+    font-weight: 700;
+}
+
+.summary {
+    display: grid;
+    gap: 0.25rem;
+    margin: 0;
+}
+
+.summary dt {
+    font-weight: 700;
+}
+
+.summary dd {
+    margin: 0 0 0.75rem;
+    overflow-wrap: anywhere;
+}
+
+/* Footer */
 footer {
     padding: 1.5rem 1rem;
     background-color: var(--navy);

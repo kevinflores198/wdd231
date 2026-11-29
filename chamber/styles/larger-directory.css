@@ -87,7 +87,6 @@
     .hero-content {
         padding: 3rem 4rem;
         background-color: #ffffff00;
-
         background-image: linear-gradient(90deg, #0b2545e6 0%, #0b254599 55%, #0b254500 100%);
     }
 
@@ -110,5 +109,10 @@
 
     .spotlight-list {
         grid-template-columns: repeat(3, 1fr);
+    }
+
+    .join-layout {
+        grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+        align-items: start;
     }
 }
