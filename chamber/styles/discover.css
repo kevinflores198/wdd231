@@ -1,0 +1,204 @@
+/* Discover page */
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+.discover .page-heading p {
+    margin-top: 0;
+}
+
+/* Visit message (localStorage) */
+.visit-banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin: 1rem 0 1.5rem;
+    padding: 0.75rem 0.75rem 0.75rem 1.25rem;
+    border-left: 6px solid var(--gold);
+    border-radius: var(--radius);
+    background-color: var(--navy);
+    color: var(--white);
+    font-weight: 700;
+}
+
+.visit-banner[hidden] {
+    display: none;
+}
+
+.visit-banner p {
+    margin: 0;
+}
+
+.visit-banner :focus-visible {
+    outline-color: var(--gold);
+}
+
+.visit-close {
+    flex-shrink: 0;
+    width: 2.75rem;
+    height: 2.75rem;
+    border: 2px solid var(--white);
+    border-radius: 999px;
+    background-color: #ffffff00;
+    color: var(--white);
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+/* Cards: small layout (320px to 640px) */
+.discover-grid {
+    display: grid;
+    gap: 1.25rem;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "one"
+        "two"
+        "three"
+        "four"
+        "five"
+        "six"
+        "seven"
+        "eight";
+}
+
+.area-1 { grid-area: one; }
+.area-2 { grid-area: two; }
+.area-3 { grid-area: three; }
+.area-4 { grid-area: four; }
+.area-5 { grid-area: five; }
+.area-6 { grid-area: six; }
+.area-7 { grid-area: seven; }
+.area-8 { grid-area: eight; }
+
+.discover-card {
+    display: grid;
+    align-content: start;
+    gap: 0.6rem;
+    padding: 1.25rem;
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: 0 2px 6px #0b25451f;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "title"
+        "figure"
+        "address"
+        "description"
+        "button";
+}
+
+.discover-card h2 {
+    grid-area: title;
+    margin: 0;
+    font-size: 1.3rem;
+}
+
+.discover-card figure {
+    grid-area: figure;
+    margin: 0;
+    overflow: hidden;
+    border-radius: calc(var(--radius) - 0.25rem);
+}
+
+.discover-card img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+}
+
+.discover-card address {
+    grid-area: address;
+    font-style: normal;
+    font-weight: 700;
+}
+
+.discover-card p {
+    grid-area: description;
+    margin: 0;
+}
+
+.discover-card .level-button {
+    grid-area: button;
+    align-self: start;
+}
+
+/* Medium layout (641px to 1024px): two columns, image on top of the title */
+@media screen and (min-width: 40.0625rem) {
+    .discover-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-areas:
+            "one two"
+            "three four"
+            "five six"
+            "seven eight";
+    }
+
+    .discover-card {
+        grid-template-areas:
+            "figure"
+            "title"
+            "address"
+            "description"
+            "button";
+    }
+
+    /* Hover effect only in larger views */
+    .discover-card img {
+        transition: transform 0.4s ease, filter 0.4s ease;
+    }
+
+    .discover-card img:hover {
+        transform: scale(1.08);
+        filter: saturate(1.4) brightness(1.05);
+    }
+}
+
+/* Large layout (1025px and above): four columns with wide featured cards */
+@media screen and (min-width: 64.0625rem) {
+    .discover-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        grid-template-areas:
+            "one one two three"
+            "four five six six"
+            "seven seven eight eight";
+    }
+
+    .area-1,
+    .area-6,
+    .area-7,
+    .area-8 {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        grid-template-rows: auto auto auto 1fr;
+        column-gap: 1.25rem;
+        grid-template-areas:
+            "figure title"
+            "figure address"
+            "figure description"
+            "figure button";
+    }
+
+    .area-1 figure,
+    .area-6 figure,
+    .area-7 figure,
+    .area-8 figure {
+        align-self: start;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .discover-card img {
+        transition: none;
+    }
+}

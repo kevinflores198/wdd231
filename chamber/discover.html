@@ -4,18 +4,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Member Directory – Buenos Aires Chamber of Commerce</title>
+    <title>Discover Buenos Aires – Buenos Aires Chamber of Commerce</title>
     <meta name="description"
-        content="Browse the member businesses of the Buenos Aires Chamber of Commerce in a grid or a list, with address, phone, and website.">
+        content="Discover eight places of interest in Buenos Aires, from the Teatro Colón to Caminito, chosen by the Buenos Aires Chamber of Commerce.">
     <meta name="author" content="kevin nicolas flores gonzalez">
 
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Member Directory – Buenos Aires Chamber of Commerce">
+    <meta property="og:title" content="Discover Buenos Aires – Buenos Aires Chamber of Commerce">
     <meta property="og:description"
-        content="Browse the member businesses of the Buenos Aires Chamber of Commerce in a grid or a list.">
+        content="Eight places of interest in Buenos Aires for visitors and new members of the chamber.">
     <meta property="og:image" content="https://kevinflores198.github.io/wdd231/chamber/images/chamber-og.jpg">
-    <meta property="og:image:alt" content="Buenos Aires Chamber of Commerce member directory">
-    <meta property="og:url" content="https://kevinflores198.github.io/wdd231/chamber/directory.html">
+    <meta property="og:image:alt" content="Buenos Aires Chamber of Commerce">
+    <meta property="og:url" content="https://kevinflores198.github.io/wdd231/chamber/discover.html">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
@@ -24,16 +24,17 @@
     <link rel="stylesheet" href="styles/normalize-directory.css">
     <link rel="stylesheet" href="styles/small-directory.css">
     <link rel="stylesheet" href="styles/larger-directory.css">
+    <link rel="stylesheet" href="styles/discover.css">
     <script defer src="scripts/navigation-directory.js"></script>
     <script defer src="scripts/getdate-directory.js"></script>
-    <script defer src="scripts/directory.js"></script>
+    <script type="module" src="scripts/discover.js"></script>
 </head>
 
 <body>
     <header>
         <div class="header-inner">
             <a class="brand" href="index.html">
-                <img src="images/logo-no-back.png" alt="" width="48" height="48">
+                <img src="images/logo.svg" alt="" width="48" height="48">
                 <span>Buenos Aires Chamber of Commerce</span>
             </a>
             <button id="menu-button" class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav"
@@ -47,11 +48,30 @@
         </nav>
     </header>
 
-    <main>
+    <main class="discover">
         <section class="page-heading">
-            <h1 style="height: 60vh; display: flex; justify-content: center; align-items: center;">Working on it to give you the best experience!</h1>
+            <h1>Discover Buenos Aires</h1>
+            <p>Eight places our members recommend to every visitor and new business in the city.</p>
         </section>
 
+        <aside id="visit-banner" class="visit-banner" aria-labelledby="visit-title">
+            <h2 id="visit-title" class="visually-hidden">Your visits</h2>
+            <p id="visit-message" role="status"></p>
+            <button id="visit-close" class="visit-close" type="button" aria-label="Close message">✕</button>
+        </aside>
+
+        <section aria-labelledby="places-title">
+            <h2 id="places-title" class="visually-hidden">Places of interest</h2>
+            <div id="discover-grid" class="discover-grid"></div>
+        </section>
+
+        <dialog id="place-dialog" aria-labelledby="dialog-title">
+            <h2 id="dialog-title"></h2>
+            <address id="dialog-address"></address>
+            <p id="dialog-description"></p>
+            <p><a id="dialog-map" href="https://www.google.com/maps" target="_blank" rel="noopener">See it on Google Maps</a></p>
+            <button class="level-button" type="button" data-close>Close</button>
+        </dialog>
     </main>
 
     <footer>
