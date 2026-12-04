@@ -1,0 +1,695 @@
+:root {
+    --white: #FFFFFF;
+    --ice: #F1F5FB;
+    --line: #D6E0EE;
+    --blue: #0050B3;
+    --blue-light: #E3EDFA;
+    --midnight: #0B1A33;
+    --muted: #4A5872;
+    --gold: #FFB400;
+    --star: #8F5A00;
+    --radius: 1rem;
+    --shadow: 0 4px 16px #0b1a3314;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: var(--ice);
+    color: var(--midnight);
+    font-family: "Inter", system-ui, sans-serif;
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3,
+.brand {
+    margin: 0;
+    font-family: "Rajdhani", system-ui, sans-serif;
+    font-weight: 700;
+    line-height: 1.15;
+}
+
+p {
+    margin: 0;
+}
+
+a {
+    color: var(--blue);
+}
+
+:focus-visible {
+    outline: 3px solid var(--blue);
+    outline-offset: 2px;
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+/* Header and navigation */
+header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color: var(--white);
+    border-bottom: 1px solid var(--line);
+}
+
+.header-inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 72rem;
+    margin: 0 auto;
+    padding: 0.6rem 1rem;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    color: var(--midnight);
+    font-size: 1.6rem;
+    text-decoration: none;
+}
+
+.brand img {
+    border-radius: 0.75rem;
+}
+
+.menu-button {
+    display: grid;
+    gap: 0.3rem;
+    place-content: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    border: 1px solid var(--line);
+    border-radius: 0.75rem;
+    background-color: var(--ice);
+    cursor: pointer;
+}
+
+.menu-bar {
+    display: block;
+    width: 1.3rem;
+    height: 0.15rem;
+    border-radius: 1rem;
+    background-color: var(--midnight);
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+/* Hamburger turns into an X when the menu is open */
+.menu-button[aria-expanded="true"] .menu-bar:nth-child(1) {
+    transform: translateY(0.45rem) rotate(45deg);
+}
+
+.menu-button[aria-expanded="true"] .menu-bar:nth-child(2) {
+    opacity: 0;
+}
+
+.menu-button[aria-expanded="true"] .menu-bar:nth-child(3) {
+    transform: translateY(-0.45rem) rotate(-45deg);
+}
+
+.site-nav {
+    display: none;
+    flex-basis: 100%;
+    flex-direction: column;
+    gap: 0.25rem;
+    padding: 0.75rem 0 0.25rem;
+}
+
+.site-nav.open {
+    display: flex;
+}
+
+.site-nav a {
+    padding: 0.7rem 1rem;
+    border: 2px solid transparent;
+    border-radius: 0.75rem;
+    color: var(--muted);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.site-nav a:hover {
+    background-color: var(--ice);
+    color: var(--blue);
+}
+
+.site-nav a[aria-current="page"] {
+    border-color: var(--blue);
+    background-color: var(--white);
+    color: var(--blue);
+}
+
+/* Main layout */
+main {
+    display: grid;
+    gap: 1.5rem;
+    max-width: 72rem;
+    margin: 0 auto;
+    padding: 1.5rem 1rem 3rem;
+}
+
+.eyebrow {
+    margin-bottom: 0.4rem;
+    color: var(--blue);
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+}
+
+.page-head h1 {
+    font-size: 2.5rem;
+}
+
+.page-head p:last-child,
+.section-head p:last-child {
+    max-width: 42rem;
+    margin-top: 0.5rem;
+    color: var(--muted);
+}
+
+/* Home hero */
+.hero {
+    display: grid;
+    justify-items: start;
+    gap: 1rem;
+    padding: 2rem 1.5rem;
+    border-radius: 1.5rem;
+    background-color: var(--blue);
+    background-image: radial-gradient(circle at 85% 20%, #ffffff1f 0 18%, #ffffff00 18.5%), linear-gradient(135deg, #0B2F6B, #0050B3 55%, #1E6FD9);
+    color: var(--white);
+}
+
+.hero .eyebrow {
+    color: var(--white);
+}
+
+.hero h1 {
+    font-size: 2.75rem;
+}
+
+.hero p:not(.eyebrow) {
+    max-width: 34rem;
+}
+
+.hero-button,
+.submit-button {
+    padding: 0.75rem 1.4rem;
+    border: 0;
+    border-radius: 0.75rem;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.hero-button {
+    background-color: var(--white);
+    color: var(--blue);
+}
+
+.hero-button:hover,
+.submit-button:hover {
+    transform: translateY(-2px);
+}
+
+.section {
+    display: grid;
+    gap: 1.25rem;
+    padding-top: 1rem;
+}
+
+.section h2 {
+    font-size: 2rem;
+}
+
+.section-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.text-link {
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.text-link:hover {
+    text-decoration: underline;
+}
+
+/* Filters */
+.filters {
+    display: grid;
+    gap: 0.75rem;
+}
+
+.filters input[type="search"],
+.filters select,
+.recommend-form input,
+.recommend-form select,
+.recommend-form textarea {
+    width: 100%;
+    min-height: 2.9rem;
+    padding: 0.6rem 0.9rem;
+    border: 1px solid #8A9AB5;
+    border-radius: 0.75rem;
+    background-color: var(--white);
+    color: var(--midnight);
+}
+
+.check-field {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    justify-self: start;
+    min-height: 2.9rem;
+    padding: 0 1rem;
+    border: 1px solid #8A9AB5;
+    border-radius: 0.75rem;
+    background-color: var(--white);
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.check-field input {
+    width: 1.1rem;
+    height: 1.1rem;
+    accent-color: var(--blue);
+}
+
+.game-count {
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+[role="status"]:empty {
+    display: none;
+}
+
+/* Game cards */
+.game-grid {
+    display: grid;
+    gap: 1.25rem;
+}
+
+.game-card {
+    display: grid;
+    grid-template-rows: auto 1fr;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background-color: var(--white);
+    box-shadow: var(--shadow);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.game-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 24px #0b1a3324;
+}
+
+.game-card img {
+    display: block;
+    width: 100%;
+    height: auto;
+    background-color: var(--line);
+}
+
+.cover-photo {
+    aspect-ratio: 460 / 215;
+    object-fit: cover;
+}
+
+.card-body {
+    display: grid;
+    align-content: start;
+    gap: 0.35rem;
+    padding: 1.1rem 1.25rem 1.25rem;
+}
+
+.card-title {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 0.5rem;
+}
+
+.card-body h2,
+.card-body h3 {
+    font-size: 1.4rem;
+}
+
+.badge {
+    flex-shrink: 0;
+    padding: 0.15rem 0.6rem;
+    border-radius: 999px;
+    background-color: var(--blue-light);
+    color: var(--blue);
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.meta,
+.publisher {
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+.stars {
+    color: var(--star);
+    font-size: 1.5rem;
+    letter-spacing: 0.1em;
+    line-height: 1.2;
+}
+
+.card-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    margin-top: 0.75rem;
+}
+
+.details-button,
+.save-button {
+    min-height: 2.75rem;
+    border-radius: 0.6rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.details-button {
+    padding: 0;
+    border: 0;
+    background-color: var(--white);
+    color: var(--blue);
+}
+
+.details-button:hover {
+    text-decoration: underline;
+}
+
+.save-button {
+    padding: 0 1rem;
+    border: 1px solid var(--line);
+    background-color: var(--white);
+    color: var(--blue);
+}
+
+.save-button[aria-pressed="true"] {
+    border-color: var(--blue);
+    background-color: var(--blue);
+    color: var(--white);
+}
+
+/* Recommend form */
+.recommend {
+    padding: 1.5rem;
+    border-radius: 1.5rem;
+    background-color: var(--white);
+    box-shadow: var(--shadow);
+}
+
+.recommend-text p:last-child {
+    margin-top: 0.5rem;
+    color: var(--muted);
+}
+
+.recommend-form {
+    display: grid;
+    gap: 1rem;
+}
+
+.recommend-form label {
+    display: grid;
+    gap: 0.3rem;
+    font-weight: 600;
+}
+
+.recommend-form textarea {
+    resize: vertical;
+}
+
+.submit-button {
+    justify-self: start;
+    background-color: var(--blue);
+    color: var(--white);
+}
+
+/* Dialog */
+dialog {
+    width: min(92vw, 32rem);
+    max-height: 90vh;
+    padding: 1.5rem;
+    border: 0;
+    border-radius: var(--radius);
+    background-color: var(--white);
+    color: var(--midnight);
+}
+
+dialog::backdrop {
+    background-color: #0b1a33b3;
+}
+
+#dialog-content {
+    display: grid;
+    gap: 0.5rem;
+    margin-bottom: 1.25rem;
+}
+
+#dialog-content h2 {
+    font-size: 1.9rem;
+}
+
+#dialog-content h3 {
+    margin-top: 0.5rem;
+    color: var(--blue);
+    font-size: 1.2rem;
+}
+
+#dialog-content img {
+    width: 100%;
+    height: auto;
+    border-radius: 0.75rem;
+}
+
+.close-button {
+    min-height: 2.75rem;
+    padding: 0 1.4rem;
+    border: 2px solid var(--blue);
+    border-radius: 0.75rem;
+    background-color: var(--white);
+    color: var(--blue);
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.facts {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 0.35rem 1rem;
+    margin: 0.5rem 0;
+}
+
+.facts dt {
+    font-weight: 600;
+}
+
+.facts dd {
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+/* Thanks and attributions pages */
+.thanks-layout {
+    display: grid;
+    gap: 1.25rem;
+}
+
+.panel {
+    display: grid;
+    align-content: start;
+    gap: 0.75rem;
+    padding: 1.5rem;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background-color: var(--white);
+    box-shadow: var(--shadow);
+}
+
+.panel h2 {
+    color: var(--blue);
+    font-size: 1.6rem;
+}
+
+.panel ul {
+    margin: 0;
+    padding-left: 1.25rem;
+}
+
+/* Footer */
+footer {
+    background-color: var(--midnight);
+    color: var(--white);
+}
+
+.footer-inner {
+    display: grid;
+    gap: 0.75rem;
+    max-width: 72rem;
+    margin: 0 auto;
+    padding: 1.75rem 1rem;
+    font-size: 0.9rem;
+}
+
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.5rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+footer a {
+    display: inline-block;
+    padding: 0.25rem 0;
+    color: var(--white);
+}
+
+footer a:hover {
+    color: var(--gold);
+}
+
+footer :focus-visible {
+    outline-color: var(--gold);
+}
+
+/* Medium screens */
+@media screen and (min-width: 40rem) {
+    .game-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .filters {
+        grid-template-columns: 1fr auto;
+    }
+
+    .filters .search-field {
+        grid-column: 1 / -1;
+    }
+
+    .recommend-form {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .recommend-form .full {
+        grid-column: 1 / -1;
+    }
+
+    .thanks-layout {
+        grid-template-columns: 2fr 1fr;
+        align-items: start;
+    }
+
+    .footer-inner {
+        grid-template-columns: 1fr auto;
+        align-items: center;
+    }
+
+    .footer-inner #last-modified {
+        grid-column: 1 / -1;
+        color: #C9D3E3;
+    }
+}
+
+/* Larger screens: horizontal navigation with flex */
+@media screen and (min-width: 48rem) {
+    .menu-button {
+        display: none;
+    }
+
+    .site-nav {
+        display: flex;
+        flex-basis: auto;
+        flex-direction: row;
+        padding: 0.3rem;
+        border-radius: 1rem;
+        background-color: var(--ice);
+    }
+
+    .site-nav a {
+        padding: 0.45rem 1.1rem;
+    }
+
+    main {
+        gap: 2rem;
+        padding: 2.5rem 2rem 4rem;
+    }
+
+    .page-head h1 {
+        font-size: 3.25rem;
+    }
+
+    .hero {
+        padding: 3.5rem 3rem;
+    }
+
+    .hero h1 {
+        font-size: 4rem;
+    }
+
+    .filters {
+        grid-template-columns: 1fr 14rem auto;
+    }
+
+    .filters .search-field {
+        grid-column: auto;
+    }
+
+    .recommend {
+        grid-template-columns: 1fr 2fr;
+        gap: 2rem;
+        padding: 2.5rem;
+    }
+}
+
+@media screen and (min-width: 64rem) {
+    .game-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .game-card,
+    .menu-bar,
+    .hero-button,
+    .submit-button {
+        transition: none;
+    }
+}

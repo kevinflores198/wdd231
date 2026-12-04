@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wishlist | KevoPlays PS5 Diary</title>
+    <meta name="description" content="My wishlist of free-to-play games loaded live from the FreeToGame API. Search, filter by genre, and save the games you like.">
+    <meta name="author" content="Kevin Nicolas Flores Gonzalez">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Wishlist – KevoPlays PS5 Diary">
+    <meta property="og:description" content="My wishlist of free-to-play games loaded live from the FreeToGame API. Search, filter by genre, and save the games you like.">
+    <meta property="og:image" content="https://kevinflores198.github.io/wdd231/final-project/images/og-kevoplays.jpg">
+    <meta property="og:image:alt" content="KevoPlays logo and the words My PS5 game diary">
+    <meta property="og:url" content="https://kevinflores198.github.io/wdd231/final-project/wishlist.html">
+    <link rel="icon" href="images/favicon.png" type="image/png" sizes="64x64">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Rajdhani:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/main.css">
+    <script type="module" src="scripts/site.js"></script>
+    <script type="module" src="scripts/wishlist.js"></script>
+</head>
+
+<body>
+    <header>
+        <div class="header-inner">
+            <a class="brand" href="index.html">
+                <img src="images/kevo-logo.webp" alt="KevoPlays logo" width="44" height="44">
+                <span>KevoPlays</span>
+            </a>
+            <button id="menu-button" class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+                <span class="menu-bar"></span>
+                <span class="menu-bar"></span>
+                <span class="menu-bar"></span>
+            </button>
+            <nav id="site-nav" class="site-nav" aria-label="Main">
+                <a href="index.html">Home</a>
+                <a href="played.html">Played Games</a>
+                <a href="wishlist.html">Wishlist</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-head">
+            <p class="eyebrow">Up next</p>
+            <h1>Wishlist</h1>
+            <p>Games I'm curious about next. Browse live free-to-play game listings, explore their details, and save the ones you want to remember.</p>
+        </section>
+
+        <div class="filters">
+            <label class="search-field">
+                <span class="visually-hidden">Search wishlist games</span>
+                <input id="search" type="search" placeholder="Search wishlist games...">
+            </label>
+            <label class="select-field">
+                <span class="visually-hidden">Filter by genre</span>
+                <select id="genre">
+                    <option value="all">All genres</option>
+                </select>
+            </label>
+            <label class="check-field">
+                <input id="only-checkbox" type="checkbox">
+                Saved only
+            </label>
+        </div>
+
+        <p id="game-count" class="game-count" aria-live="polite"></p>
+        <p id="list-message" role="status"></p>
+        <div id="game-list" class="game-grid"></div>
+        <dialog id="details-dialog" aria-labelledby="dialog-title">
+            <div id="dialog-content"></div>
+            <button class="close-button" type="button">Close</button>
+        </dialog>
+    </main>
+
+    <footer>
+        <div class="footer-inner">
+            <p>&copy; <span id="current-year"></span> KevoPlays · Kevin Nicolas Flores Gonzalez · WDD 231</p>
+            <ul class="footer-links">
+                <li><a href="attributions.html">Attributions</a></li>
+                <li><a href="https://www.youtube.com/" target="_blank" rel="noopener">Video demonstration</a></li>
+                <li><a href="siteplan.html">Site plan</a></li>
+            </ul>
+            <p id="last-modified"></p>
+        </div>
+    </footer>
+</body>
+
+</html>
