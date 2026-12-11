@@ -1,0 +1,41 @@
+@media (min-width: 650px) {
+    .cards {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .thanks {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .recommend {
+        display: grid;
+        grid-template-columns: 1fr 2fr;
+        gap: 30px;
+    }
+}
+
+@media (min-width: 900px) {
+    #menu-btn {
+        display: none;
+    }
+
+    #nav {
+        display: flex;
+        width: auto;
+        gap: 5px;
+    }
+
+    #nav a {
+        border-top: none;
+        border-radius: 6px;
+        padding: 8px 14px;
+    }
+
+    #nav a.active {
+        background-color: var(--light);
+    }
+
+    .cards {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
