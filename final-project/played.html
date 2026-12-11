@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KevoPlays | Played Games</title>
+    <meta name="description" content="All the PS5 games I have played with my opinion about the story and online mode, the hours I played and my rating.">
+    <meta name="author" content="Kevin Nicolas Flores Gonzalez">
+    <meta property="og:title" content="KevoPlays | Played Games">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://kevinflores198.github.io/wdd231/final-project/images/og-kevoplays.jpg">
+    <meta property="og:url" content="https://kevinflores198.github.io/wdd231/final-project/played.html">
+    <link rel="icon" href="images/favicon.png" type="image/png">
+    <link rel="stylesheet" href="styles/main.css">
+    <script src="scripts/menu.js" defer></script>
+    <script type="module" src="scripts/played.js"></script>
+</head>
+
+<body>
+    <header>
+        <a href="index.html" class="logo">
+            <img src="images/kevo-logo.webp" alt="KevoPlays logo" width="40" height="40">
+            KevoPlays
+        </a>
+        <button id="menu-btn" aria-label="Menu"></button>
+        <nav id="nav">
+            <a href="index.html">Home</a>
+            <a href="played.html" class="active">Played Games</a>
+            <a href="wishlist.html">Wishlist</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Played Games</h1>
+        <p>All the games I finished or played a lot on my PS5. Click on Details to read what I think about each one.</p>
+
+        <div class="filters">
+            <button id="all-btn">All</button>
+            <button id="top-btn">Top picks</button>
+            <button id="hours-btn">Most hours</button>
+        </div>
+
+        <div id="games" class="cards"></div>
+        <dialog id="game-dialog">
+            <div id="dialog-info"></div>
+            <button id="close-btn">Close</button>
+        </dialog>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="year"></span> KevoPlays | Kevin Nicolas Flores Gonzalez | WDD 231</p>
+        <p>
+            <a href="attributions.html">Attributions</a> |
+            <a href="https://youtu.be/h0Zaq44c_-o" target="_blank">Video</a> |
+            <a href="siteplan.html">Site Plan</a>
+        </p>
+        <p id="modified"></p>
+    </footer>
+</body>
+
+</html>

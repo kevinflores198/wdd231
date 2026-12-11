@@ -1,0 +1,167 @@
+[
+    {
+        "id": "gta-vi",
+        "title": "GTA VI",
+        "genre": "Action Adventure",
+        "hours": 40,
+        "rating": 5,
+        "topPick": true,
+        "story": "Lucia and Jason's story in Vice City feels like a crime movie, and the city is the most alive open world I have played.",
+        "online": "I spent most of my time in the story mode. I am curious to see how the online mode grows.",
+        "image": "https://www.rockstargames.com/VI/_next/static/media/Jason_Lucia_Rooftop_With_Logos_landscape.04l3xybfa4~6m.jpg?akim=1&imdensity=1&imwidth=480"
+    },
+    {
+        "id": "spider-man-2",
+        "title": "Marvel's Spider-Man 2",
+        "genre": "Action Adventure",
+        "hours": 29,
+        "rating": 5,
+        "topPick": true,
+        "story": "Two Spider-Men, a great villain, and swinging over New York feels better than ever.",
+        "online": "No online mode. It is a single player game from start to finish.",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/header.jpg"
+    },
+    {
+        "id": "god-of-war-ragnarok",
+        "title": "God of War Ragnarök",
+        "genre": "Action Adventure",
+        "hours": 42,
+        "rating": 5,
+        "topPick": true,
+        "story": "An emotional story about a father and a son, with huge boss fights and beautiful worlds.",
+        "online": "No online mode. The free Valhalla expansion adds many more hours of combat.",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/header.jpg"
+    },
+    {
+        "id": "ghost-of-tsushima",
+        "title": "Ghost of Tsushima",
+        "genre": "Action Adventure",
+        "hours": 51,
+        "rating": 5,
+        "topPick": true,
+        "story": "A samurai story in an open world that looks like a movie. The duels are the best part.",
+        "online": "Legends is a free co-op mode for four players. It is great with friends.",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/header.jpg"
+    },
+    {
+        "id": "elden-ring",
+        "title": "Elden Ring",
+        "genre": "RPG",
+        "hours": 96,
+        "rating": 5,
+        "topPick": false,
+        "story": "A hard but fair world full of secrets. The story is hidden, so you discover it slowly.",
+        "online": "You can call other players to help you with bosses, or invade other worlds.",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg"
+    },
+    {
+        "id": "returnal",
+        "title": "Returnal",
+        "genre": "Shooter",
+        "hours": 34,
+        "rating": 4,
+        "topPick": false,
+        "story": "A strange and dark story on an alien planet. Every death sends you back to the start.",
+        "online": "Two players can play the co-op mode together online.",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1649240/header.jpg"
+    },
+    {
+        "id": "ratchet-and-clank",
+        "title": "Ratchet & Clank: Rift Apart",
+        "genre": "Platformer",
+        "hours": 16,
+        "rating": 4,
+        "topPick": false,
+        "story": "A funny and colorful adventure between dimensions. It shows the speed of the PS5.",
+        "online": "No online mode. It is a single player game.",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1895880/header.jpg"
+    },
+    {
+        "id": "horizon-forbidden-west",
+        "title": "Horizon Forbidden West",
+        "genre": "RPG",
+        "hours": 58,
+        "rating": 4,
+        "topPick": false,
+        "story": "Aloy fights giant robot animals in a beautiful open world after the end of the world.",
+        "online": "No online mode. The Burning Shores expansion continues the story.",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2420110/header.jpg"
+    },
+    {
+        "id": "final-fantasy-xvi",
+        "title": "Final Fantasy XVI",
+        "genre": "RPG",
+        "hours": 47,
+        "rating": 4,
+        "topPick": false,
+        "story": "A serious story about war and freedom, with giant battles between summons.",
+        "online": "No online mode. It is a single player game.",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2515020/header.jpg"
+    },
+    {
+        "id": "death-stranding",
+        "title": "Death Stranding",
+        "genre": "Action Adventure",
+        "hours": 45,
+        "rating": 4,
+        "topPick": false,
+        "story": "A strange and beautiful journey delivering packages across an empty America. Slow at first, but very emotional at the end.",
+        "online": "You never meet other players, but their bridges, ladders, and signs appear in your world and help you.",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1850570/header.jpg"
+    },
+    {
+        "id": "ea-sports-fc-25",
+        "title": "EA Sports FC 25",
+        "genre": "Sports",
+        "hours": 120,
+        "rating": 3,
+        "topPick": false,
+        "story": "The career mode is fun, but it feels very similar to the last years.",
+        "online": "Ultimate Team and the Clubs mode are where I spend most of my hours.",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2669320/ec3fb7747fd8080ef53d7686e0d98c5abe1f51f1/header.jpg"
+    },
+    {
+        "id": "it-takes-two",
+        "title": "It Takes Two",
+        "genre": "Co-op Adventure",
+        "hours": 14,
+        "rating": 5,
+        "topPick": true,
+        "story": "A couple turned into dolls must work together. Every level has a new game idea.",
+        "online": "It must be played with two players, online or on the same couch.",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/header.jpg"
+    },
+    {
+        "id": "helldivers-2",
+        "title": "Helldivers 2",
+        "genre": "Shooter",
+        "hours": 73,
+        "rating": 4,
+        "topPick": false,
+        "story": "There is almost no story. You fight bugs and robots for democracy, and it is very funny.",
+        "online": "Online co-op for four players is the main mode. Friendly fire makes it chaotic.",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/850e2f9e5bb15c5706bb9a1edc832f4f782e8be5/header.jpg"
+    },
+    {
+        "id": "resident-evil-4",
+        "title": "Resident Evil 4",
+        "genre": "Horror",
+        "hours": 21,
+        "rating": 4,
+        "topPick": false,
+        "story": "Leon goes to a scary village in Spain to save the president's daughter. Tense and fun.",
+        "online": "No online mode. The Mercenaries mode has online rankings.",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/header.jpg"
+    },
+    {
+        "id": "hogwarts-legacy",
+        "title": "Hogwarts Legacy",
+        "genre": "RPG",
+        "hours": 52,
+        "rating": 4,
+        "topPick": false,
+        "story": "Living as a student at Hogwarts is a dream. The castle is full of secrets and the magic combat is fun.",
+        "online": "No online mode. It is a single player game.",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/be2971b1023bccb04f993887d70ef4d2060262cf/header.jpg"
+    }
+]

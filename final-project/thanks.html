@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KevoPlays | Thank You</title>
+    <meta name="description" content="Thank you for recommending a game to KevoPlays. This page shows the information you sent in the form.">
+    <meta name="author" content="Kevin Nicolas Flores Gonzalez">
+    <meta property="og:title" content="KevoPlays | Thank You">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://kevinflores198.github.io/wdd231/final-project/images/og-kevoplays.jpg">
+    <meta property="og:url" content="https://kevinflores198.github.io/wdd231/final-project/thanks.html">
+    <link rel="icon" href="images/favicon.png" type="image/png">
+    <link rel="stylesheet" href="styles/main.css">
+    <script src="scripts/menu.js" defer></script>
+    <script type="module" src="scripts/thanks.js"></script>
+</head>
+
+<body>
+    <header>
+        <a href="index.html" class="logo">
+            <img src="images/kevo-logo.webp" alt="KevoPlays logo" width="40" height="40">
+            KevoPlays
+        </a>
+        <button id="menu-btn" aria-label="Menu"></button>
+        <nav id="nav">
+            <a href="index.html">Home</a>
+            <a href="played.html">Played Games</a>
+            <a href="wishlist.html">Wishlist</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Thanks for your recommendation!</h1>
+
+        <div class="thanks">
+            <section class="box">
+                <h2>This is what you sent me</h2>
+                <p><strong>Name:</strong> <span id="r-name"></span></p>
+                <p><strong>Email:</strong> <span id="r-email"></span></p>
+                <p><strong>Game:</strong> <span id="r-game"></span></p>
+                <p><strong>Genre:</strong> <span id="r-genre"></span></p>
+                <p><strong>Why:</strong> <span id="r-reason"></span></p>
+                <p><strong>Sent:</strong> <span id="r-date"></span></p>
+            </section>
+
+            <section class="box">
+                <h2>What now?</h2>
+                <p>I will look at the game and if it looks good I will add it to my list.</p>
+                <p>Meanwhile you can look at the <a href="played.html">games I played</a> or my <a href="wishlist.html">wishlist</a>.</p>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="year"></span> KevoPlays | Kevin Nicolas Flores Gonzalez | WDD 231</p>
+        <p>
+            <a href="attributions.html">Attributions</a> |
+            <a href="https://youtu.be/h0Zaq44c_-o" target="_blank">Video</a> |
+            <a href="siteplan.html">Site Plan</a>
+        </p>
+        <p id="modified"></p>
+    </footer>
+</body>
+
+</html>
